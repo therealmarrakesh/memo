@@ -4,6 +4,8 @@ A plain-text notepad for Windows 11.
 
 Memo keeps the familiar look and feel of a modern Windows notepad, without cluttering it with things you don't need.
 
+![Memo on Windows 11](assets/screenshot.png)
+
 ## Features
 
 - **Familiar Notepad essentials:** Standard shortcuts, keytips, Find & Replace, Go To Line, Word Wrap, and Zoom.
