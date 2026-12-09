@@ -1,0 +1,24 @@
+[package]
+name = "memo"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "Memo"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[lints.rust]
+warnings = "deny"
+
+[lints.clippy]
+# f32::clamp pulls in ~12 KiB of IEEE-754 float panic formatting.
+manual_clamp = "allow"
