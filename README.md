@@ -33,3 +33,7 @@ Requires a Rust MSVC toolchain (edition 2024, Rust 1.91+) and the Windows 10/11 
 cargo build --release
 cargo test
 ```
+
+---
+
+Copyright (c) 2026 therealmarrakesh. All rights reserved.
